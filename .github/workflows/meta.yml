@@ -1,0 +1,25 @@
+name: repo-meta
+
+on:
+  push:
+    paths:
+      - '.github/workflows/meta.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Patch repository metadata
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -fsS -X PATCH \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/289000bithubewwe/289000bithubewwe \
+            -d '{"description":"boundless · 无界 — local-first Rust native AI desktop workbench · GitHub Profile","homepage":"https://github.com/289000bithubewwe/boundless","topics":["boundless","ai-workbench","rust","local-first","windows-desktop","byok","mcp","ai-agent"]}'
