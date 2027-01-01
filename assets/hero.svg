@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 460" width="1280" height="460" role="img" aria-label="boundless hero">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070C"/><stop offset="0.55" stop-color="#0B1220"/><stop offset="1" stop-color="#161019"/></linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FB923C"/><stop offset="0.5" stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.45" stop-color="#FDBA74"/><stop offset="1" stop-color="#FB923C"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F172A" stop-opacity="0.92"/><stop offset="1" stop-color="#111827" stop-opacity="0.72"/></linearGradient>
+    <radialGradient id="aura1"><stop offset="0" stop-color="#FB923C" stop-opacity="0.42"/><stop offset="1" stop-color="#FB923C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="aura2"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.32"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M 44 0 L 0 0 0 44" fill="none" stroke="#94A3B8" stroke-opacity="0.1" stroke-width="1"/></pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+  <rect width="1280" height="460" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="460" rx="28" fill="url(#grid)"/>
+  <circle cx="160" cy="110" r="190" fill="url(#aura1)"/>
+  <circle cx="1120" cy="300" r="220" fill="url(#aura2)"/>
+  <rect x="1.5" y="1.5" width="1277" height="457" rx="27" fill="none" stroke="url(#frame)" stroke-opacity="0.75" stroke-width="3"/>
+  <rect x="70" y="34" width="220" height="34" rx="17" fill="#0B1220" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <circle cx="92" cy="51" r="5" fill="#34D399"><animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="106" y="56" fill="#A5F3FC" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="2">SYSTEM · ONLINE</text>
+  <rect x="1024" y="34" width="186" height="34" rx="17" fill="#1A120A" stroke="#FB923C" stroke-opacity="0.65"/>
+  <text x="1117" y="56" text-anchor="middle" fill="#FDBA74" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="1.5">v1.5.0 · MIT</text>
+  <text x="640" y="196" text-anchor="middle" fill="none" stroke="#FB923C" stroke-opacity="0.35" stroke-width="14" font-family="Arial Black,Segoe UI,Microsoft YaHei,sans-serif" font-size="142" font-weight="900" letter-spacing="10" filter="url(#soft)">BOUNDLESS</text>
+  <text x="640" y="196" text-anchor="middle" fill="url(#title)" font-family="Arial Black,Segoe UI,Microsoft YaHei,sans-serif" font-size="142" font-weight="900" letter-spacing="10">BOUNDLESS</text>
+  <text x="640" y="238" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace,Consolas,Microsoft YaHei,monospace" font-size="18" letter-spacing="4">无界 · LOCAL-FIRST AI WORKBENCH · RUST NATIVE x64</text>
+  <line x1="180" y1="264" x2="1100" y2="264" stroke="url(#frame)" stroke-opacity="0.55" stroke-width="1.5"/>
+  <g>
+    <rect x="60" y="294" width="366" height="126" rx="18" fill="url(#card)" stroke="#FB923C" stroke-opacity="0.4"/>
+    <text x="86" y="326" fill="#FB923C" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="2">01 / ENGINE</text>
+    <text x="86" y="360" fill="#FFFFFF" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="23" font-weight="700">Rust x64 · WebView2</text>
+    <text x="86" y="392" fill="#94A3B8" font-family="ui-monospace,Consolas,monospace" font-size="13">ZERO .NET · ELECTRON · NODE RUNTIME</text>
+    <rect x="460" y="294" width="366" height="126" rx="18" fill="url(#card)" stroke="#22D3EE" stroke-opacity="0.4"/>
+    <text x="486" y="326" fill="#67E8F9" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="2">02 / PLATFORM</text>
+    <text x="486" y="360" fill="#FFFFFF" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="23" font-weight="700">ToolHost × Audit × Policy</text>
+    <text x="486" y="392" fill="#94A3B8" font-family="ui-monospace,Consolas,monospace" font-size="13">22 NATIVE TOOLS · 106 TESTS PASSING</text>
+    <rect x="852" y="294" width="368" height="126" rx="18" fill="url(#card)" stroke="#A78BFA" stroke-opacity="0.4"/>
+    <text x="878" y="326" fill="#C4B5FD" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="2">03 / KNOWLEDGE</text>
+    <text x="878" y="360" fill="#FFFFFF" font-family="Segoe UI,Microsoft YaHei,sans-serif" font-size="23" font-weight="700">Skill Router · Memory · Plan</text>
+    <text x="878" y="392" fill="#94A3B8" font-family="ui-monospace,Consolas,monospace" font-size="13">OFFLINE PACKS · DSH 0.4 BRIDGE</text>
+  </g>
+  <rect x="0" y="0" width="160" height="2" fill="#FFFFFF" opacity="0.75"><animateTransform attributeName="transform" type="translate" from="-160 0" to="1280 0" dur="5s" repeatCount="indefinite"/></rect>
+</svg>
